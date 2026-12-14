@@ -150,7 +150,6 @@
 | 2026.07.13 – 07.16 | **반도체 소자 제작 및 전기적 특성 분석 (심화)** 수료 · 32시간 | 반도체공정기술교육원 |
 | 2025.07.02 – 07.04 | **삼성생명 금융멘토링** 수료 | 삼성생명 대치금융SFP지점 |
 | ~ 2025.06.26 | **제3기 천안형 글로벌 인재육성 사업** 초급과정 수료 | (사)블루문드림 |
-| | **충남형 SW 인재 양성 과정** 머신러닝 수료 | |
 
 <table><tr>
 <td align="center" width="33%"><a href="assets/certificates/posco_kdeal_ondevice_ai.jpg"><img src="assets/certificates/posco_kdeal_ondevice_ai.jpg" width="200"></a><br><sub>포스코 K-뉴딜 아카데미 1기</sub></td>
