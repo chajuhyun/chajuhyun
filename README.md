@@ -30,66 +30,32 @@
 
 ## 🗂 프로젝트 타임라인 (진행한 순서)
 
-### 2025
+> 🏆 대회 · 해커톤 　 📚 교육 프로젝트 　 🙋 개인 프로젝트
 
-#### 2025.04 – 06 · [신용 수준에 따라 소비 경향이 다를까?](https://github.com/chajuhyun/credit-segment-consumption-analysis)
-`Python` `CatBoost` `통계 검정` · 천안형 글로벌 인재육성 사업 수료 프로젝트 · 팀장
+| 시기 | 구분 | 프로젝트 | 누구를 위해, 무엇을 |
+|---|---|---|---|
+| 2025.04–06 | 📚 교육 프로젝트<br><sub>제3기 천안형 글로벌 인재육성 사업</sub> | [신용 수준별 소비 경향 분석](https://github.com/chajuhyun/credit-segment-consumption-analysis) | **카드사** 관점에서 "쇼핑을 많이 하는 고객일수록 신용 수준이 높을까?"를 고객 데이터로 검증 |
+| 2025.07 | 🏆 해커톤<br><sub>2025 구름톤 유니브 충남톤</sub> | [충남톤 4팀 백엔드](https://github.com/2025Chungnamthon/2025_CHUNGNAM_TEAM_4_BE) | 팀 서비스의 백엔드(Spring Boot) 개발 참여 |
+| 2025.08 | 🏆 대회<br><sub>제7회 Future Finance A.I. Challenge</sub> | [꽁돈버킷](https://github.com/chajuhyun/kkongdon-bucket) | **자신에게 맞는 절세·복지 혜택을 모르는 개인**이 아낀 돈으로 버킷리스트를 이루도록, 혜택·금융상품 추천과 세법 상담 챗봇 제공 |
+| 2025.09 | 🏆 해커톤<br><sub>2025 구름톤 유니브 SEASONTHON</sub> | [SEASONTHON 53팀 백엔드](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_53_BE) | **개발자·디자이너 사용자**에게 직군·성향별 미션과 챌린지를 주는 서비스의 백엔드 (카카오 로그인, JWT, 온보딩 API) |
+| 2026.06–07 | 🏆 대회<br><sub>제5회 모빌리티 공모전 AI 분야</sub> | [전기차 배터리 팩 선택적 열관리](https://github.com/chajuhyun/ev-battery-thermal-lstm) | **배터리 관리 시스템(BMS)** 관점에서 팩 수명을 정하는 가장 약한 셀을 찾아, 온도 예측(LSTM) 기반 열관리로 셀 간 수명 편차를 줄임 |
+| 2026.07 | 🙋 개인 프로젝트<br><sub>포스코 온디바이스 AI 교육 중</sub> | [Metal Defect Inspector](https://github.com/chajuhyun/metal-defect-inspector) | **강판 표면 검사 라인**에서 쓸 결함 검출 모델(YOLO)을 CPU 기기용으로 만드는 첫 파일럿 |
+| 2026.10 | 🏆 대회<br><sub>제6회 K-인공지능 제조데이터 분석 경진대회</sub> | [공장 전력 최대피크 예측·경보](https://github.com/chajuhyun/manufacturing-data-competition) | **공장 전력 관리 담당자**가 전기요금을 정하는 최대피크를 미리 알고 부하를 옮기도록, 피크 경보와 저감 시나리오 제공 |
+| 2026.10 | 📚 교육 프로젝트<br><sub>포스코 온디바이스 AI 교육 1기</sub> | ⭐ [FabRx 가상 팹](https://github.com/chajuhyun/fabrx-virtual-fab) | **반도체 공정 엔지니어**가 MOSFET 외관 불량(YOLO, Jetson)과 공정 이상 원인을 바로 확인하고, 보정안을 검토·승인하도록 만든 가상 팹 |
+| 2026.11 | 🙋 개인 프로젝트 | [로봇 작업 단계 인식](https://github.com/chajuhyun/robot-teaching-data-analysis) | **로봇 공정 관리자**가 로봇이 지금 어떤 작업 단계인지 알도록, 관절 센서 시계열로 작업 단계를 인식 (데이터 누수 검증 포함) |
+| 2026.11 | 🏆 해커톤 (수상)<br><sub>K-뉴딜 아카데미 2026 AI 해커톤</sub> | ⭐ [SteelGuardian](https://github.com/chajuhyun/steelguardian-anomaly-inspection) | **불량 사진이 부족한 제조 현장의 품질 검사**를 위해, 정상 사진만으로 학습해 불량을 찾고 Pass / Rework / Scrap을 판정 |
+| 2026.11 | 🙋 개인 프로젝트 | [센서 이상 1차 필터](https://github.com/chajuhyun/airfirst-sensor-anomaly-filter) | **수백 개 센서를 다 볼 수 없는 설비 운영자**에게 이상 구간만 골라 주고, 센서 고장인지 설비 이상인지 1차로 구분 |
+| 2026.11 | 🙋 개인 프로젝트 | [산업가스 문서 근거 찾기](https://github.com/chajuhyun/airfirst-industrial-gas-doc-qa) | **산업가스 취급 정보를 찾는 직원**에게 질문의 근거 문장과 출처를 보여 주고, 근거가 약하면 "모른다"고 답하는 검색 |
 
-카드사 고객 70,560명 데이터로 가설을 세우고, 발표 후 직접 재검증해 오류를 바로잡았어요. 1년 반 뒤 원본 40만 명 데이터로 다시 검증했어요.
+### 프로젝트별 핵심 결과
 
-#### 2025.07 · [충남톤 백엔드](https://github.com/2025Chungnamthon/2025_CHUNGNAM_TEAM_4_BE)
-`Java` `Spring Boot` · 2025 구름톤 유니브 충남톤 · 팀 프로젝트 백엔드 참여
-
-#### 2025.08 · [꽁돈버킷: 절세로 꿈을 이루다](https://github.com/chajuhyun/kkongdon-bucket)
-`React` `Express` `Gemini API` `RAG` · 제7회 Future Finance A.I. Challenge · 3인 팀
-
-절세로 아낀 돈을 버킷리스트와 연결하는 웹 서비스. 세법 상담 챗봇과 복지 데이터 검색을 붙였어요.
-
-#### 2025.09 · [SEASONTHON 백엔드](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_53_BE)
-`Java` `Spring Boot` `Docker` · 2025 구름톤 유니브 SEASONTHON · 팀 프로젝트 백엔드 참여
-
-### 2026
-
-#### 2026.06 – 07 · [전기차 배터리 팩 선택적 열관리](https://github.com/chajuhyun/ev-battery-thermal-lstm)
-`LSTM` `Arrhenius` `SciPy` · 제5회 모빌리티 공모전 AI 분야 · 팀장
-
-저온 리튬 플레이팅이 팩 수명의 병목임을 찾고, 4중 열관리로 Zone 간 SOH 편차를 93% 줄였어요 (시뮬레이션).
-
-#### 2026.07 · [Metal Defect Inspector](https://github.com/chajuhyun/metal-defect-inspector)
-`YOLOv8` `ONNX` `INT8` · 포스코 온디바이스 AI 교육 · 개인 파일럿
-
-강판 결함 데이터(NEU-DET)로 YOLOv8n을 학습하고, 다른 데이터(GC10-DET)에서 성능이 얼마나 떨어지는지 확인하도록 설계한 첫 Vision 파일럿이에요.
-
-#### 2026.10 · [공장 전력 최대피크 예측·경보](https://github.com/chajuhyun/manufacturing-data-competition)
-`LightGBM` `로지스틱 회귀` `부트스트랩` · 제6회 K-인공지능 제조데이터 분석 경진대회
-
-15분 최대수요전력을 1시간 전 98%, 하루 전 82% 경보하고, 부하 재배분으로 최고점을 낮추는 시나리오를 만들었어요.
-
-#### 2026.10 · 🔍 [FabRx: 트렌치 MOSFET 자율 진단·보정 가상 팹](https://github.com/chajuhyun/fabrx-virtual-fab)
-`YOLO26n-seg` `Gaussian Process` `Jetson Orin` `Unity` · 포스코 온디바이스 AI 교육 1기 · 팀 프로젝트
-
-- **내 담당**: 2단 GP 서로게이트(Vth 오차 2.19 mV), 베이지안 진단 에이전트(판정한 것 중 95% 정답), Jetson 서비스화(응답 6 ms)
-- 팀 통합 레포: [posco-team4](https://github.com/ann-star20/posco-team4)
-
-#### 2026.11 · [로봇 작업 단계 인식](https://github.com/chajuhyun/robot-teaching-data-analysis)
-`1D-CNN` `ONNX` `MySQL`
-
-무작위 분할 0.93 → 시나리오 분할 0.48 → Sim→Real 0.37. 데이터 누수를 찾아 검증 설계부터 다시 했어요.
-
-#### 2026.11 · 🔍 [SteelGuardian: 정상만 보고 불량을 찾는 표면 검사](https://github.com/chajuhyun/steelguardian-anomaly-inspection)
-`PatchCore` `비지도 이상탐지` `FastAPI` · K-뉴딜 아카데미 AI 해커톤 수상 · 5인 팀
-
-- **내 담당**: PatchCore 모델링, 임계치 최적화, 성능·강건성 평가 (AUROC 0.9971, CPU 103 ms)
-
-#### 2026.11 · [센서 이상 1차 필터](https://github.com/chajuhyun/airfirst-sensor-anomaly-filter)
-`pandas` `이상 탐지` · 개인 미니 프로젝트
-
-펌프 설비 센서 8개에서 이상 구간을 걸러 내고 센서 고장인지 설비 이상인지 1차로 구분해요. 일부러 고장을 넣어 보며 놓치는 경우까지 확인했어요.
-
-#### 2026.11 · [산업가스 문서 근거 찾기](https://github.com/chajuhyun/airfirst-industrial-gas-doc-qa)
-`TF-IDF` `RAG 검색` · 개인 미니 프로젝트
-
-틀린 근거로 답하는 비율을 53%에서 17%로 줄이고, 답 없는 질문의 90%에 "모른다"고 답하게 만든 검색 프로토타입이에요.
+- **FabRx** (내 담당: 서로게이트 모델·진단 에이전트·Jetson 서비스화): Vth 예측 오차 2.19 mV, 판정한 진단의 95% 정답, 응답 6 ms · 팀 통합 레포 [posco-team4](https://github.com/ann-star20/posco-team4)
+- **SteelGuardian** (내 담당: PatchCore 모델링·임계치·평가): AUROC 0.9971, 불량 검출 Recall 100%, CPU 추론 103 ms
+- **배터리 열관리** (팀장): 셀 간 수명 편차 44.8%p → 3.1%p (시뮬레이션)
+- **전력 피크 경보**: 최대피크를 1시간 전 98%, 하루 전 82% 경보
+- **로봇 작업 단계**: 무작위 분할 점수 0.93이 시나리오 분할 0.48로 떨어지는 데이터 누수를 찾아 검증 설계를 다시 함
+- **문서 근거 찾기**: 틀린 근거로 답하는 비율 53% → 17%
+- **신용·소비 분석** (팀장): 발표 후 직접 재검증해 오류 4건을 찾아 바로잡음
 
 ---
 
