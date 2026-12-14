@@ -24,7 +24,8 @@
 | | 프로젝트 | 한 줄 요약 |
 |---|---|---|
 | 🔍 | [**FabRx**](https://github.com/chajuhyun/fabrx-virtual-fab) | 직접 촬영한 MOSFET 외관 불량을 YOLO로 분할해 Jetson에서 판정하고, 공정 이상의 원인과 보정안을 제시하는 가상 팹 |
-| 🔍 | [**SteelGuardian**](https://github.com/chajuhyun/steelguardian-anomaly-inspection) | 불량 사진 없이 정상만으로 학습하는 표면 결함 검사, 카메라 악조건 강건성 시험까지 · 해커톤 수상 |
+| 🔍 | [**SteelGuardian**](https://github.com/chajuhyun/steelguardian-anomaly-inspection) | 불량 사진 없이 정상만으로 학습하는 표면 결함 검사, 카메라 악조건 강건성 시험까지 · K-뉴딜 아카데미 해커톤 최우수상 |
+| 🏆 | [**충남톤 ESG 플랫폼**](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE) | 천안 시민 다회용기 배달·자원순환 챌린지 서비스의 회원·JWT 인증·게시판 API 14개 담당 · 5개 대학 연합 해커톤 11팀 중 3위 수상 |
 
 ---
 
@@ -40,11 +41,11 @@
 
 **카드사** 관점에서 "쇼핑을 많이 하는 고객일수록 신용 수준이 높을까?"를 고객 70,560명 데이터로 검증했어요. 발표 후 직접 재검증해 오류 4건을 찾아 바로잡았어요.
 
-#### 2025.07 · [충남톤 4팀 백엔드](https://github.com/2025Chungnamthon/2025_CHUNGNAM_TEAM_4_BE)
-🏆 **해커톤** · 2025 구름톤 유니브 충남톤 · 팀 프로젝트<br>
-`Java` `Spring Boot`
+#### 2025.07 · ⭐ [충남톤 4팀: 천안 시민 ESG 실천 플랫폼 백엔드](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE)
+🏆 **해커톤** · 2025 구름톤 유니브 충남톤 (5개 대학 연합) · 6인 팀 · **11팀 중 3위 수상**<br>
+`Java` `Spring Boot` `JWT`
 
-팀 서비스의 백엔드 개발에 참여했어요.
+**천안 시민**이 다회용기 배달과 자원순환 미션에 참여해 포인트로 배달비를 줄이는 서비스에서, 회원가입·로그인·JWT 인증·게시판 API 14개를 맡았어요. 로그아웃한 토큰의 재사용을 막았고, 게시글이 일부만 저장되는 문제를 임시저장·확정·롤백 순서로 해결했어요.
 
 #### 2025.08 · [꽁돈버킷: 절세로 꿈을 이루다](https://github.com/chajuhyun/kkongdon-bucket)
 🏆 **대회** · 제7회 Future Finance A.I. Challenge · 3인 팀<br>
