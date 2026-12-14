@@ -149,6 +149,7 @@
 | 2026.07.29 – 11.11 | **K-뉴딜 아카데미 온디바이스 AI 기반 산업용 소프트웨어 개발 1기** 수료 | 포스코인재창조원 (고용노동부) |
 | 2026.07.13 – 07.16 | **반도체 소자 제작 및 전기적 특성 분석 (심화)** 수료 · 32시간 | 반도체공정기술교육원 |
 | 2025.07.02 – 07.04 | **삼성생명 금융멘토링** 수료 | 삼성생명 대치금융SFP지점 |
+| 2025.06.04 – 06.28 | **현직자 직무 라이브 클래스 (단국 커리어랩 D-LAB)** 수료 · 10시간 | 단국대학교 (잇다 운영) |
 | ~ 2025.06.26 | **제3기 천안형 글로벌 인재육성 사업** 초급과정 수료 | (사)블루문드림 |
 
 <table><tr>
@@ -157,4 +158,5 @@
 <td align="center" width="33%"><a href="assets/certificates/samsung_life_mentoring.jpg"><img src="assets/certificates/samsung_life_mentoring.jpg" width="200"></a><br><sub>삼성생명 금융멘토링</sub></td>
 </tr><tr>
 <td align="center" width="33%"><a href="assets/certificates/cheonan_global_talent.jpg"><img src="assets/certificates/cheonan_global_talent.jpg" width="200"></a><br><sub>천안형 글로벌 인재육성</sub></td>
+<td align="center" width="33%"><a href="assets/certificates/dankook_dlab_job_class.jpg"><img src="assets/certificates/dankook_dlab_job_class.jpg" width="200"></a><br><sub>단국 커리어랩 D-LAB</sub></td>
 </tr></table>
