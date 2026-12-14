@@ -25,7 +25,7 @@
 |---|---|---|
 | 🔍 | [**FabRx**](https://github.com/chajuhyun/fabrx-virtual-fab) | 직접 촬영한 MOSFET 외관 불량을 YOLO로 분할해 Jetson에서 판정하고, 공정 이상의 원인과 보정안을 제시하는 가상 팹 |
 | 🔍 | [**SteelGuardian**](https://github.com/chajuhyun/steelguardian-anomaly-inspection) | 불량 사진 없이 정상만으로 학습하는 표면 결함 검사, 카메라 악조건 강건성 시험까지 · K-뉴딜 아카데미 해커톤 최우수상 |
-| 🏆 | [**아나(ANA)**](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE) | 친환경 미션 포인트를 지역 소상공인 가게에서 쓰는 천안시 캠페인 앱의 회원·JWT 인증·게시판 API 14개 담당 · 5개 대학 연합 해커톤 11팀 중 3위 수상 |
+| 🏆 | [**아나(ANA)**](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE) | 친환경 미션 포인트를 지역 소상공인 가게에서 쓰는 천안시 캠페인 앱의 회원·JWT 인증·게시판 API 14개 담당 · 충남톤 2025 우수상 (11팀 중 3위) |
 
 ---
 
@@ -42,7 +42,7 @@
 **카드사** 관점에서 "쇼핑을 많이 하는 고객일수록 신용 수준이 높을까?"를 고객 70,560명 데이터로 검증했어요. 발표 후 직접 재검증해 오류 4건을 찾아 바로잡았어요.
 
 #### 2025.07 · ⭐ [아나(ANA): 천안시 친환경 캠페인 앱 백엔드](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE)
-🏆 **해커톤** · 구름톤 유니브 4기 충남지부 해커톤 (5개 대학 연합) · 6인 팀 · **11팀 중 3위 수상**<br>
+🏆 **해커톤** · 제1회 충남권 대학 연합 해커톤 '충남톤 2025' · 6인 팀 · **우수상 (11팀 중 3위)**<br>
 `Java` `Spring Boot` `JWT`
 
 **천안 시민**이 친환경 미션을 수행하고 받은 포인트를 지역 소상공인 가게에서 쓰는 캠페인 앱에서, 회원가입·로그인·JWT 인증·게시판 API 14개를 맡았어요. 로그아웃한 토큰의 재사용을 막았고, 게시글이 일부만 저장되는 문제를 임시저장·확정·롤백 순서로 해결했어요.
@@ -128,8 +128,34 @@
 
 ---
 
+## 🏆 수상
+
+| 날짜 | 상 | 대회 | 프로젝트 |
+|---|---|---|---|
+| 2026.11.10 | **최우수상** | 포스코 인재창조원 K-뉴딜 아카데미 내부 해커톤 | [SteelGuardian](https://github.com/chajuhyun/steelguardian-anomaly-inspection) |
+| 2025.07.29 | **우수상** (11팀 중 3위) | 제1회 충남권 대학 연합 해커톤 '충남톤 2025' (백석대학교 지역혁신추진단) | [아나(ANA)](https://github.com/chajuhyun/2025_CHUNGNAM_TEAM_4_BE) |
+
+<table><tr>
+<td align="center" width="33%"><a href="assets/certificates/award_steelguardian.jpg"><img src="assets/certificates/award_steelguardian.jpg" width="200"></a><br><sub>K-뉴딜 아카데미 해커톤 최우수상</sub></td>
+<td align="center" width="33%"><a href="assets/certificates/award_chungnamthon_2025.jpg"><img src="assets/certificates/award_chungnamthon_2025.jpg" width="200"></a><br><sub>충남톤 2025 우수상</sub></td>
+</tr></table>
+
+---
+
 ## 📚 교육
 
-- **포스코 온디바이스 AI 교육 1기** (K-뉴딜 아카데미 비전AI / 딥러닝 과정) · 2026
-- **충남형 SW 인재 양성 과정** 머신러닝 수료
-- **제3기 천안형 글로벌 인재육성 사업** 초급과정 수료 ((사)블루문드림) · 2025
+| 기간 | 과정 | 기관 |
+|---|---|---|
+| 2026.07.29 – 11.11 | **K-뉴딜 아카데미 온디바이스 AI 기반 산업용 소프트웨어 개발 1기** 수료 | 포스코인재창조원 (고용노동부) |
+| 2026.07.13 – 07.16 | **반도체 소자 제작 및 전기적 특성 분석 (심화)** 수료 · 32시간 | 반도체공정기술교육원 |
+| 2025.07.02 – 07.04 | **삼성생명 금융멘토링** 수료 | 삼성생명 대치금융SFP지점 |
+| ~ 2025.06.26 | **제3기 천안형 글로벌 인재육성 사업** 초급과정 수료 | (사)블루문드림 |
+| | **충남형 SW 인재 양성 과정** 머신러닝 수료 | |
+
+<table><tr>
+<td align="center" width="33%"><a href="assets/certificates/posco_kdeal_ondevice_ai.jpg"><img src="assets/certificates/posco_kdeal_ondevice_ai.jpg" width="200"></a><br><sub>포스코 K-뉴딜 아카데미 1기</sub></td>
+<td align="center" width="33%"><a href="assets/certificates/spta_semiconductor.jpg"><img src="assets/certificates/spta_semiconductor.jpg" width="200"></a><br><sub>반도체 소자 제작·특성 분석</sub></td>
+<td align="center" width="33%"><a href="assets/certificates/samsung_life_mentoring.jpg"><img src="assets/certificates/samsung_life_mentoring.jpg" width="200"></a><br><sub>삼성생명 금융멘토링</sub></td>
+</tr><tr>
+<td align="center" width="33%"><a href="assets/certificates/cheonan_global_talent.jpg"><img src="assets/certificates/cheonan_global_talent.jpg" width="200"></a><br><sub>천안형 글로벌 인재육성</sub></td>
+</tr></table>
